@@ -1,0 +1,25 @@
+python -m venv venv
+.\venv\Scripts\Activate.ps1
+pip install fastapi uvicorn
+uvicorn main:app --reload
+http://127.0.0.1:8000/docs
+pip install sqlalchemy pymysql  //Install the Python MySQL packages
+    We're using:
+        SQLAlchemy → Python's database/ORM layer
+        PyMySQL → allows Python to communicate with MySQL
+
+
+uvicorn main:app --host 0.0.0.0 --port 8000 --reload
+
+pip install python-dotenv
+
+//frontend :
+    npx create-expo-app@latest .
+    npm install @react-native-async-storage/async-storage
+    npx expo install expo-secure-store
+    npx expo start --clear
+    npm install --save-dev @expo/ngrok@^4.1.0
+    npx expo install --check
+    npx expo install --fix
+    npx expo start --tunnel --clear
+    npx expo install react-native-safe-area-context
