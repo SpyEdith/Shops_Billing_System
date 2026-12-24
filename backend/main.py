@@ -82,6 +82,8 @@ app.add_middleware(
         "http://localhost:8081",
         "http://127.0.0.1:8081",
         "https://shopsbillingsystem.vercel.app",
+        "https://shopsbillingsystem-spyediths-projects.vercel.app",
+        "https://shopsbillingsystem-git-main-spyediths-projects.vercel.app",
     ],
     allow_origin_regex=(
         r"https?://(localhost|127\.0\.0\.1|10\.\d{1,3}\.\d{1,3}\.\d{1,3}"
